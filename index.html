@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexus Studio — Award-winning creative digital agency crafting pixel-perfect web experiences, mobile apps, and brand identities that inspire." />
+  <meta name="keywords" content="digital agency, web design, web development, UI/UX, branding, mobile apps" />
+  <meta name="author" content="Nexus Studio" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nexus Studio — Creative Digital Agency" />
+  <meta property="og:description" content="We craft digital experiences that inspire. Award-winning design & development studio." />
+  <meta property="og:url" content="https://nexusstudio.com" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nexus Studio — Creative Digital Agency" />
+  <meta name="twitter:description" content="We craft digital experiences that inspire." />
+
+  <link rel="canonical" href="https://nexusstudio.com/index.html" />
+  <title>Nexus Studio — Creative Digital Agency</title>
+
+  <!-- Preconnect fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <!-- Schema.org Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Nexus Studio",
+    "url": "https://nexusstudio.com",
+    "description": "Award-winning creative digital agency",
+    "email": "hello@nexusstudio.com",
+    "telephone": "+1 (555) 000-0000"
+  }
+  </script>
+</head>
+<body>
+
+<!-- ── Preloader ─────────────────────────────────────── -->
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-logo">Nexus<span style="background:var(--gradient-primary);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Studio</span></div>
+  <div class="preloader-bar-track"><div class="preloader-bar"></div></div>
+</div>
+
+<!-- ── Navigation ────────────────────────────────────── -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo" aria-label="Nexus Studio home">Nexus<span>Studio</span></a>
+
+    <ul id="nav-menu" role="menubar">
+      <li role="none"><a href="index.html"     class="nav-link" role="menuitem">Home</a></li>
+      <li role="none"><a href="about.html"     class="nav-link" role="menuitem">About</a></li>
+      <li role="none"><a href="services.html"  class="nav-link" role="menuitem">Services</a></li>
+      <li role="none"><a href="portfolio.html" class="nav-link" role="menuitem">Portfolio</a></li>
+      <li role="none"><a href="contact.html"   class="nav-link" role="menuitem">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme"></button>
+      <a href="contact.html" class="btn btn--primary" id="nav-cta">Get Started →</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle mobile menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════════════════ -->
+<section id="hero" aria-label="Hero section">
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="hero-bg-gradient" aria-hidden="true"></div>
+  <div class="orb orb--primary hero-orb-1" aria-hidden="true" style="width:600px;height:600px;top:-200px;right:-100px;"></div>
+  <div class="orb orb--secondary hero-orb-2" aria-hidden="true" style="width:400px;height:400px;bottom:-100px;left:-100px;"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+
+      <!-- Content -->
+      <div class="hero-content">
+        <div class="hero-badge hero-badge-anim">
+          <span class="badge-dot" aria-hidden="true"></span>
+          ✦ Award-winning Digital Agency
+        </div>
+
+        <h1 class="hero-title hero-title-anim">
+          We craft
+          <span class="gradient-text">digital experiences</span>
+          that inspire
+        </h1>
+
+        <p class="hero-subtitle hero-subtitle-anim">
+          Transforming bold ideas into pixel-perfect realities through cutting-edge design,
+          development, and strategic thinking.
+        </p>
+
+        <div class="hero-cta hero-cta-anim">
+          <a href="portfolio.html" class="btn btn--primary btn--lg" data-magnetic id="hero-portfolio-btn">
+            View Our Work →
+          </a>
+          <a href="about.html" class="btn btn--outline btn--lg" id="hero-about-btn">
+            Our Story
+          </a>
+        </div>
+
+        <div class="hero-stats hero-stats-anim">
+          <div class="hero-stat">
+            <span class="hero-stat-number"
+                  data-counter
+                  data-target="150"
+                  data-suffix="+"
+                  data-duration="2000">150+</span>
+            <span class="hero-stat-label">Projects Delivered</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number"
+                  data-counter
+                  data-target="50"
+                  data-suffix="+"
+                  data-duration="2000">50+</span>
+            <span class="hero-stat-label">Happy Clients</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number"
+                  data-counter
+                  data-target="8"
+                  data-suffix="+"
+                  data-duration="1500">8+</span>
+            <span class="hero-stat-label">Years Experience</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="hero-visual hero-visual-anim" aria-hidden="true">
+        <div class="hero-card-main glass-card" data-tilt data-tilt-max="8">
+          <img src="assets/images/portfolio_dashboard.png"
+               alt="Dashboard project preview"
+               class="hero-card-img"
+               loading="eager" />
+          <div class="hero-card-info">
+            <div>
+              <div class="hero-card-title">Analytics Dashboard</div>
+              <div class="hero-card-sub">DataFlow Inc. · 2024</div>
+            </div>
+            <span class="hero-card-badge">Live ●</span>
+          </div>
+        </div>
+
+        <!-- Floating cards -->
+        <div class="hero-mini-card glass-card hero-mini-card--tl">
+          <div class="hero-mini-icon">🏆</div>
+          <div>
+            <div class="hero-mini-label">Awards Won</div>
+            <div class="hero-mini-value">24+</div>
+          </div>
+        </div>
+
+        <div class="hero-mini-card glass-card hero-mini-card--br">
+          <div class="hero-mini-icon">⭐</div>
+          <div>
+            <div class="hero-mini-label">Client Rating</div>
+            <div class="hero-mini-value">4.98 / 5</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>Scroll to explore</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     MARQUEE
+     ═══════════════════════════════════════════════════ -->
+<section class="marquee-section" aria-label="Clients and technologies">
+  <div class="marquee-wrapper">
+    <div class="marquee-track" role="list">
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Airbnb</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Spotify</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Notion</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Figma</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Vercel</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Linear</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Stripe</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Shopify</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> OpenAI</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Framer</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> AWS</div>
+      <div class="marquee-item" role="listitem"><span class="marquee-dot"></span> Google</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     SERVICES PREVIEW
+     ═══════════════════════════════════════════════════ -->
+<section class="section" id="services-preview" aria-labelledby="services-preview-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title" id="services-preview-heading">
+        Services that <span class="gradient-text">scale your vision</span>
+      </h2>
+      <p class="section-subtitle">
+        From concept to launch, we provide end-to-end digital services that deliver
+        measurable results and unforgettable experiences.
+      </p>
+    </div>
+
+    <div class="grid-3 reveal-stagger">
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">🎨</div>
+        <h3 class="service-title">UI/UX Design</h3>
+        <p class="service-desc">Research-driven design that delights users and drives conversion. From wireframes to pixel-perfect Figma prototypes.</p>
+        <a href="services.html#design" class="service-link" id="service-design-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">💻</div>
+        <h3 class="service-title">Web Development</h3>
+        <p class="service-desc">Blazing-fast, SEO-optimised websites and web apps built with modern frameworks and best-in-class performance.</p>
+        <a href="services.html#dev" class="service-link" id="service-dev-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">📱</div>
+        <h3 class="service-title">Mobile Apps</h3>
+        <p class="service-desc">Native-quality iOS & Android experiences built with React Native, optimized for performance and user retention.</p>
+        <a href="services.html#mobile" class="service-link" id="service-mobile-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">✨</div>
+        <h3 class="service-title">Brand Identity</h3>
+        <p class="service-desc">Comprehensive brand systems — logo, typography, color, and guidelines — that create instant recognition.</p>
+        <a href="services.html#brand" class="service-link" id="service-brand-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">📊</div>
+        <h3 class="service-title">Growth Strategy</h3>
+        <p class="service-desc">Data-driven SEO, CRO, and digital marketing strategies that grow your audience and improve key metrics.</p>
+        <a href="services.html#growth" class="service-link" id="service-growth-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="service-card" data-tilt data-tilt-max="6">
+        <div class="service-icon" aria-hidden="true">🤖</div>
+        <h3 class="service-title">AI Integration</h3>
+        <p class="service-desc">Integrate cutting-edge AI capabilities — GPT, vision, recommendation systems — into your product roadmap.</p>
+        <a href="services.html#ai" class="service-link" id="service-ai-link">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:var(--space-10);" class="reveal">
+      <a href="services.html" class="btn btn--outline btn--lg" id="all-services-btn">View All Services →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     STATS
+     ═══════════════════════════════════════════════════ -->
+<section class="stats-section" aria-labelledby="stats-heading">
+  <div class="container">
+    <div class="stats-grid reveal-stagger">
+      <div class="stat-card">
+        <div class="stat-number-wrap">
+          <span class="stat-number"
+                data-counter
+                data-target="150"
+                data-suffix="+"
+                data-duration="2200"
+                id="stat-projects">0</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number-wrap">
+          <span class="stat-number"
+                data-counter
+                data-target="98"
+                data-suffix="%"
+                data-duration="2000"
+                id="stat-satisfaction">0</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number-wrap">
+          <span class="stat-number"
+                data-counter
+                data-target="24"
+                data-suffix="+"
+                data-duration="1800"
+                id="stat-awards">0</span>
+          <span class="stat-label">Design Awards</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number-wrap">
+          <span class="stat-number"
+                data-counter
+                data-target="8"
+                data-suffix="+"
+                data-duration="1500"
+                id="stat-years">0</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     FEATURED WORK
+     ═══════════════════════════════════════════════════ -->
+<section class="section" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Selected Work</span>
+      <h2 class="section-title" id="work-heading">
+        Work that <span class="gradient-text">speaks for itself</span>
+      </h2>
+      <p class="section-subtitle">
+        A curated selection of recent projects showcasing our design and engineering excellence.
+      </p>
+    </div>
+
+    <div class="work-grid reveal">
+      <div class="work-item">
+        <img src="assets/images/portfolio_dashboard.png" alt="Analytics Dashboard project" class="work-img" loading="lazy" />
+        <div class="work-overlay">
+          <div class="work-category">Web Application</div>
+          <div class="work-title">Analytics Dashboard — DataFlow Inc.</div>
+          <a href="portfolio.html" class="work-arrow" aria-label="View project">→</a>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="assets/images/portfolio_ecommerce.png" alt="E-commerce project" class="work-img" loading="lazy" />
+        <div class="work-overlay">
+          <div class="work-category">E-Commerce</div>
+          <div class="work-title">Luxe Fashion Store</div>
+          <a href="portfolio.html" class="work-arrow" aria-label="View project">→</a>
+        </div>
+      </div>
+      <div class="work-item">
+        <img src="assets/images/portfolio_mobile.png" alt="Mobile app project" class="work-img" loading="lazy" />
+        <div class="work-overlay">
+          <div class="work-category">Mobile App</div>
+          <div class="work-title">FitTrack Mobile App</div>
+          <a href="portfolio.html" class="work-arrow" aria-label="View project">→</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:var(--space-10);" class="reveal">
+      <a href="portfolio.html" class="btn btn--primary btn--lg" id="all-work-btn">See All Projects →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     TESTIMONIALS
+     ═══════════════════════════════════════════════════ -->
+<section class="section testimonials-section" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Client Love</span>
+      <h2 class="section-title" id="testimonials-heading">
+        What our <span class="gradient-text">clients say</span>
+      </h2>
+    </div>
+
+    <div class="glass-card reveal" style="padding:var(--space-4);max-width:860px;margin:0 auto;">
+      <div class="testimonials-carousel">
+        <div class="testimonials-track">
+
+          <article class="testimonial-card is-active" aria-label="Testimonial from Sarah Chen">
+            <blockquote class="testimonial-quote">
+              Nexus Studio completely transformed our digital presence. The attention to detail,
+              the animations, and the overall UX is beyond anything we expected. Our conversions
+              increased by 340% within 3 months of launch.
+            </blockquote>
+            <footer class="testimonial-footer">
+              <div class="testimonial-avatar" style="background:linear-gradient(135deg,#7c3aed,#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px;">S</div>
+              <div>
+                <div class="testimonial-name">Sarah Chen</div>
+                <div class="testimonial-role">CEO, DataFlow Inc.</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" aria-label="Testimonial from Marcus Rodriguez">
+            <blockquote class="testimonial-quote">
+              The team at Nexus Studio is world-class. They delivered our e-commerce platform
+              two weeks ahead of schedule with zero compromises on quality. The glassmorphism
+              design is stunning and our customers love it.
+            </blockquote>
+            <footer class="testimonial-footer">
+              <div class="testimonial-avatar" style="background:linear-gradient(135deg,#f59e0b,#f43f5e);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px;">M</div>
+              <div>
+                <div class="testimonial-name">Marcus Rodriguez</div>
+                <div class="testimonial-role">Founder, Luxe Brands Co.</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card" aria-label="Testimonial from Aisha Patel">
+            <blockquote class="testimonial-quote">
+              Working with Nexus was a revelation. They don't just build what you ask for —
+              they challenge your thinking, suggest better solutions, and ultimately deliver
+              something far beyond your original vision.
+            </blockquote>
+            <footer class="testimonial-footer">
+              <div class="testimonial-avatar" style="background:linear-gradient(135deg,#10b981,#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:18px;">A</div>
+              <div>
+                <div class="testimonial-name">Aisha Patel</div>
+                <div class="testimonial-role">CPO, FitLife Studios</div>
+              </div>
+              <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+            </footer>
+          </article>
+
+        </div><!-- /.testimonials-track -->
+
+        <nav class="carousel-controls" aria-label="Testimonial navigation">
+          <button class="carousel-btn" id="testimonial-prev" aria-label="Previous testimonial">←</button>
+          <div class="carousel-dots" role="tablist">
+            <button class="carousel-dot is-active" role="tab" aria-selected="true"  aria-label="Testimonial 1"></button>
+            <button class="carousel-dot"            role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+            <button class="carousel-dot"            role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+          </div>
+          <button class="carousel-btn" id="testimonial-next" aria-label="Next testimonial">→</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     CTA
+     ═══════════════════════════════════════════════════ -->
+<section class="section cta-section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div class="orb orb--primary" aria-hidden="true" style="width:500px;height:500px;top:-200px;left:-150px;opacity:0.3;"></div>
+      <div class="orb orb--secondary" aria-hidden="true" style="width:400px;height:400px;bottom:-150px;right:-100px;opacity:0.25;"></div>
+
+      <span class="section-tag" style="justify-content:center;">Ready to Start?</span>
+      <h2 class="cta-title" id="cta-heading">
+        Let's build something <span class="gradient-text">extraordinary</span> together
+      </h2>
+      <p class="cta-subtitle">
+        Have a project in mind? Let's talk. We'll respond within 24 hours.
+      </p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn--primary btn--lg" id="cta-contact-btn" data-magnetic>
+          Start a Project →
+        </a>
+        <a href="portfolio.html" class="btn btn--ghost btn--lg" id="cta-portfolio-btn">
+          View Portfolio
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Nexus<span>Studio</span></a>
+        <p class="footer-tagline">
+          Crafting digital experiences that inspire, engage, and convert. Building the future, one pixel at a time.
+        </p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Twitter" id="social-twitter"><em>𝕏</em></a>
+          <a href="#" class="social-link" aria-label="LinkedIn" id="social-linkedin">in</a>
+          <a href="#" class="social-link" aria-label="Dribbble" id="social-dribbble">🏀</a>
+          <a href="#" class="social-link" aria-label="GitHub" id="social-github">⌥</a>
+        </div>
+      </div>
+
+      <nav aria-label="Company links">
+        <p class="footer-title">Company</p>
+        <ul class="footer-links">
+          <li><a href="about.html"     class="footer-link" id="footer-about">About Us</a></li>
+          <li><a href="services.html"  class="footer-link" id="footer-services">Services</a></li>
+          <li><a href="portfolio.html" class="footer-link" id="footer-portfolio">Portfolio</a></li>
+          <li><a href="contact.html"   class="footer-link" id="footer-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Services links">
+        <p class="footer-title">Services</p>
+        <ul class="footer-links">
+          <li><a href="services.html" class="footer-link" id="footer-design">UI/UX Design</a></li>
+          <li><a href="services.html" class="footer-link" id="footer-dev">Web Development</a></li>
+          <li><a href="services.html" class="footer-link" id="footer-mobile">Mobile Apps</a></li>
+          <li><a href="services.html" class="footer-link" id="footer-brand">Branding</a></li>
+        </ul>
+      </nav>
+
+      <address style="font-style:normal;">
+        <p class="footer-title">Contact</p>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@nexusstudio.com" class="footer-link" id="footer-email">hello@nexusstudio.com</a></li>
+          <li><a href="tel:+15550000000" class="footer-link" id="footer-phone">+1 (555) 000-0000</a></li>
+          <li><span class="footer-link">San Francisco, CA</span></li>
+          <li><span class="footer-link">Mon–Fri, 9am–6pm PST</span></li>
+        </ul>
+      </address>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Nexus Studio. All rights reserved.</p>
+      <nav class="footer-legal" aria-label="Legal links">
+        <a href="#" id="footer-privacy">Privacy Policy</a>
+        <a href="#" id="footer-terms">Terms of Service</a>
+        <a href="#" id="footer-cookies">Cookie Policy</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>
